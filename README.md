@@ -18,9 +18,9 @@ The official World MTA website, developed to provide players with access to serv
 ### 🔒 Source Code
 This repository is intended for portfolio and showcase purposes only. The website's source code is private and is not included in this repository.
 
----
-
 **Designed & Developed by HoseinFadaei**
+
+---
 
 ### 🌐 WEXO COD — Technology & Digital Innovation
 
