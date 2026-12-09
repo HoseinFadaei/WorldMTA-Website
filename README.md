@@ -22,4 +22,28 @@ This repository is intended for portfolio and showcase purposes only. The websit
 
 **Designed & Developed by HoseinFadaei**
 
-© World MTA. All Rights Reserved.
+### 🌐 WEXO COD — Technology & Digital Innovation
+
+**WEXO COD** is an independently owned technology brand founded and owned by **HoseinFadaei**, focused on digital services, software development, gaming, and innovation.
+
+**World MTA** is one of the projects developed and managed under WEXO COD.
+
+WEXO COD aims to gradually expand into different areas of technology, developing and managing various digital products, services, and projects.
+
+**Brand Owner & Founder:** HoseinFadaei
+
+**Official Brand:** WEXO COD
+
+**Telegram:** [@WEXOcod](https://t.me/WEXOcod)
+
+**Instagram:** [@wexo.cod](https://instagram.com/wexo.cod)
+
+*WEXO COD — Beyond Technology.*
+
+---
+
+<p align="center">
+  © World MTA. All Rights Reserved.
+  <br>
+  A WEXO COD Project.
+</p>
